@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  background-color: black;
+  height: 100vh;
+}
+.nav-bar {
+  background-color: black;
+  margin: auto;
+  position: relative;
+}
+.nav-bar > img {
+  height: 5%;
+  width: 2.5%;
+}
+.parent {
+  background-image: url(/assets/login-backup.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #0055ff;
+  height: 95%;
+}
+
+.login {
+  font-size: 24px;
+  color: white;
+  background-image: url(/assets/login-photo.jpg);
+  background-repeat: no-repeat;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  margin-left: 50%;
+}
+.form-section {
+  display: block;
+  align-items: center;
+  margin: auto;
+
+  width: 156px;
+}
+.email {
+  margin: 2px;
+}
+.password {
+  margin: 2px;
+}
+.submit-field {
+  display: inline-block;
+  margin-left: 28%;
+}
