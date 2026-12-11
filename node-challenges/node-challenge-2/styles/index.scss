@@ -52,7 +52,6 @@ body {
       }
     }
 
-    /* Hide hamburger icon on desktop */
     .icon {
       display: none;
       color: #472434;
@@ -76,7 +75,6 @@ body {
       }
     }
 
-    /* Mobile Styles (600px and below) */
     @media screen and (max-width: 600px) {
       .icon {
         display: block;
@@ -86,7 +84,6 @@ body {
         display: none;
       }
 
-      /* Dropdown triggered when JS adds .responsive to .nav-bar */
       &.responsive {
         .nav-links {
           display: flex;

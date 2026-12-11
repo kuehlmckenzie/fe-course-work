@@ -43,9 +43,6 @@ body .nav-bar .logo-wrapper a img {
   height: 70px;
   display: block;
 }
-body .nav-bar {
-  /* Hide hamburger icon on desktop */
-}
 body .nav-bar .icon {
   display: none;
   color: #472434;
@@ -65,18 +62,12 @@ body .nav-bar .nav-links a {
 body .nav-bar .nav-links a:hover {
   cursor: pointer;
 }
-body .nav-bar {
-  /* Mobile Styles (600px and below) */
-}
 @media screen and (max-width: 600px) {
   body .nav-bar .icon {
     display: block;
   }
   body .nav-bar .nav-links {
     display: none;
-  }
-  body .nav-bar {
-    /* Dropdown triggered when JS adds .responsive to .nav-bar */
   }
   body .nav-bar.responsive .nav-links {
     display: flex;
