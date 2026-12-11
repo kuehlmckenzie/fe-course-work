@@ -1,28 +1,4 @@
 @import url("https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap");
-@media screen and (max-width: 600px) {
-  .nav-bar a:not(:first-child) {
-    display: none;
-  }
-  .nav-bar a.icon {
-    float: right;
-    display: block;
-  }
-}
-@media screen and (max-width: 600px) {
-  .nav-bar.responsive {
-    position: relative;
-  }
-  .nav-bar.responsive a.icon {
-    position: absolute;
-    right: 0;
-    top: 0;
-  }
-  .nav-bar.responsive a {
-    float: none;
-    display: block;
-    text-align: left;
-  }
-}
 :root {
   width: 100vw;
   background-color: #fe9ec4;
@@ -36,53 +12,87 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin: 0;
-  font-family: "merienda", cursive;
+  font-family: "Merienda", cursive;
 }
-body h6 {
-  text-align: center;
-}
-body h1 {
+body h1,
+body h3,
+body h6,
+body p {
   text-align: center;
 }
 body h2 {
-  font: size 500px;
+  font-size: 500px;
   text-align: center;
   text-decoration-color: #472434;
   -webkit-text-decoration: underline 5px;
           text-decoration: underline 5px;
 }
-body h3 {
-  text-decoration: none;
-  text-align: center;
-}
-body p {
-  text-align: center;
-}
 body .nav-bar {
   margin-top: -85vh;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   height: 100px;
   width: 98vw;
+  position: relative;
 }
 body .nav-bar .logo-wrapper a {
   padding-left: 10%;
 }
 body .nav-bar .logo-wrapper a img {
   height: 70px;
+  display: block;
+}
+body .nav-bar {
+  /* Hide hamburger icon on desktop */
+}
+body .nav-bar .icon {
+  display: none;
+  color: #472434;
+  font-size: 28px;
+  padding-right: 15px;
+  text-decoration: none;
 }
 body .nav-bar .nav-links {
-  align-content: space-between;
-}
-body .nav-bar .nav-links:hover {
-  cursor: pointer;
+  display: flex;
+  align-items: center;
 }
 body .nav-bar .nav-links a {
   padding-right: 15px;
   text-decoration: none;
   color: #472434;
 }
-body .nav-bar fa-bars {
-  display: none;
+body .nav-bar .nav-links a:hover {
+  cursor: pointer;
+}
+body .nav-bar {
+  /* Mobile Styles (600px and below) */
+}
+@media screen and (max-width: 600px) {
+  body .nav-bar .icon {
+    display: block;
+  }
+  body .nav-bar .nav-links {
+    display: none;
+  }
+  body .nav-bar {
+    /* Dropdown triggered when JS adds .responsive to .nav-bar */
+  }
+  body .nav-bar.responsive .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 90px;
+    right: 15px;
+    background-color: #fe9ec4;
+    border: 2px solid #472434;
+    border-radius: 8px;
+    padding: 15px;
+    gap: 12px;
+    z-index: 100;
+  }
+  body .nav-bar.responsive .nav-links a {
+    padding-right: 0;
+    text-align: right;
+  }
 }/*# sourceMappingURL=index.css.map */
